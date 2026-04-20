@@ -1,0 +1,318 @@
+:root {
+  --color-ivory: #fcfaf6;
+  --color-sand: #f5ede0;
+  --color-clay: #d8c3a8;
+  --color-mocha: #7b5a43;
+  --color-bark: #4b3427;
+  --color-sage: #7c8a72;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.nav-link {
+  color: rgba(75, 52, 39, 0.8);
+  font-size: 0.95rem;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-bark);
+}
+
+.section-kicker {
+  margin-bottom: 0.75rem;
+  color: rgba(123, 90, 67, 0.75);
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.15;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 1.75rem;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 2rem;
+  box-shadow: 0 18px 45px rgba(91, 66, 47, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(91, 66, 47, 0.16);
+}
+
+.feature-card h3 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  color: var(--color-bark);
+}
+
+.feature-card p {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  color: rgba(123, 90, 67, 0.82);
+}
+
+.feature-icon {
+  height: 1.4rem;
+  width: 1.4rem;
+  color: var(--color-mocha);
+}
+
+.form-label {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  font-size: 0.92rem;
+  color: rgba(75, 52, 39, 0.9);
+}
+
+.form-input {
+  width: 100%;
+  border: 1px solid rgba(216, 195, 168, 0.8);
+  border-radius: 1rem;
+  background: #fff;
+  padding: 0.95rem 1rem;
+  font-size: 0.95rem;
+  color: var(--color-bark);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: rgba(123, 90, 67, 0.8);
+  box-shadow: 0 0 0 4px rgba(216, 195, 168, 0.22);
+}
+
+.form-message {
+  min-height: 1.4rem;
+  font-size: 0.9rem;
+}
+
+.timeline-card {
+  position: relative;
+  margin-bottom: 2rem;
+  border-radius: 1.5rem;
+  background: #fff;
+  padding: 1.5rem;
+  box-shadow: 0 18px 45px rgba(91, 66, 47, 0.08);
+}
+
+.timeline-card h3 {
+  margin-top: 0.2rem;
+  font-size: 1.15rem;
+  color: var(--color-bark);
+}
+
+.timeline-card p:last-child {
+  margin-top: 0.6rem;
+  color: rgba(123, 90, 67, 0.82);
+  font-size: 0.92rem;
+  line-height: 1.85;
+}
+
+.timeline-year {
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(123, 90, 67, 0.62);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2rem;
+  top: 1.8rem;
+  height: 0.9rem;
+  width: 0.9rem;
+  border-radius: 999px;
+  background: var(--color-mocha);
+  box-shadow: 0 0 0 8px rgba(216, 195, 168, 0.45);
+}
+
+.service-showcase {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(216, 195, 168, 0.6);
+  border-radius: 2rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(247, 240, 231, 0.95));
+  padding: 2rem;
+  min-height: 16rem;
+  box-shadow: 0 18px 45px rgba(91, 66, 47, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-showcase::after {
+  content: "";
+  position: absolute;
+  inset: auto -1.8rem -1.8rem auto;
+  height: 7rem;
+  width: 7rem;
+  border-radius: 999px;
+  background: rgba(216, 195, 168, 0.18);
+}
+
+.service-showcase:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 52px rgba(91, 66, 47, 0.14);
+}
+
+.service-showcase h2 {
+  margin-top: 1.2rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.service-showcase p {
+  margin-top: 0.9rem;
+  max-width: 30rem;
+  color: rgba(123, 90, 67, 0.82);
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+.service-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3rem;
+  width: 3rem;
+  border-radius: 999px;
+  background: rgba(216, 195, 168, 0.4);
+  color: var(--color-bark);
+}
+
+.footer-title {
+  margin-bottom: 1rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(123, 90, 67, 0.66);
+}
+
+.footer-text,
+.footer-link {
+  display: block;
+  margin-top: 0.45rem;
+  color: rgba(75, 52, 39, 0.85);
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+.footer-link:hover {
+  color: var(--color-bark);
+}
+
+.floating-call {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.5rem;
+  width: 3.5rem;
+  border-radius: 999px;
+  background: var(--color-bark);
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(75, 52, 39, 0.25);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.floating-call:hover {
+  transform: translateY(-4px);
+  background: var(--color-mocha);
+}
+
+.review-card {
+  border-radius: 1.75rem;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 1.5rem;
+  box-shadow: 0 18px 45px rgba(91, 66, 47, 0.08);
+}
+
+.review-card p {
+  color: rgba(123, 90, 67, 0.82);
+  font-size: 0.94rem;
+  line-height: 1.9;
+}
+
+.star-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(216, 195, 168, 0.8);
+  background: #fff;
+  color: rgba(216, 195, 168, 0.95);
+  transition: all 0.2s ease;
+}
+
+.star-button.is-active {
+  background: rgba(216, 195, 168, 0.18);
+  color: #e0ab25;
+  border-color: rgba(224, 171, 37, 0.35);
+}
+
+.admin-item {
+  border: 1px solid rgba(216, 195, 168, 0.5);
+  border-radius: 1.4rem;
+  padding: 1.25rem;
+}
+
+.admin-item p {
+  margin-top: 0.45rem;
+  color: rgba(123, 90, 67, 0.8);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.empty-state {
+  border-radius: 1.4rem;
+  border: 1px dashed rgba(216, 195, 168, 0.9);
+  padding: 1.5rem;
+  color: rgba(123, 90, 67, 0.8);
+  text-align: center;
+}
+
+@media (max-width: 1023px) {
+  .nav-panel.open {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .floating-call {
+    right: 1rem;
+    bottom: 1rem;
+    height: 3.25rem;
+    width: 3.25rem;
+  }
+
+  .feature-card,
+  .service-showcase {
+    padding: 1.5rem;
+  }
+}

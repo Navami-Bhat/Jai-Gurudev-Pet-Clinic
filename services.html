@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Jai Gurudev Pet Clinic</title>
+  <meta name="description" content="Explore preventive care, diagnostics, vaccinations, skin treatment, consultations, and emergency support at Jai Gurudev Pet Clinic.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: "#f5ede0",
+            ivory: "#fcfaf6",
+            clay: "#d8c3a8",
+            mocha: "#7b5a43",
+            bark: "#4b3427",
+            sage: "#7c8a72"
+          },
+          fontFamily: {
+            sans: ["Poppins", "sans-serif"],
+            display: ["Playfair Display", "serif"]
+          },
+          boxShadow: {
+            soft: "0 18px 45px rgba(91, 66, 47, 0.12)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-ivory text-bark">
+  <header class="sticky top-0 z-40 border-b border-white/60 bg-ivory/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-clay/55 text-bark">
+          <i data-lucide="paw-print" class="h-5 w-5"></i>
+        </span>
+        <span>
+          <span class="block font-display text-xl tracking-wide">Jai Gurudev</span>
+          <span class="block text-xs uppercase tracking-[0.35em] text-mocha/70">Pet Clinic</span>
+        </span>
+      </a>
+      <button class="nav-toggle inline-flex rounded-full border border-clay/70 p-2 text-bark lg:hidden" aria-label="Toggle menu">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+      <div class="nav-menu hidden items-center gap-8 lg:flex">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Doctor</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="appointment.html" class="nav-link">Book Appointment</a>
+        <a href="tel:+918788266835" class="rounded-full bg-bark px-5 py-2.5 text-sm text-white transition hover:bg-mocha">Call Now</a>
+      </div>
+    </nav>
+    <div class="nav-panel hidden border-t border-clay/40 bg-ivory/95 px-4 py-4 lg:hidden">
+      <div class="flex flex-col gap-3">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Doctor</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="appointment.html" class="nav-link">Book Appointment</a>
+        <a href="tel:+918788266835" class="rounded-full bg-bark px-5 py-3 text-center text-sm text-white">Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="rounded-[2.25rem] bg-[radial-gradient(circle_at_top_left,_rgba(216,195,168,0.35),_transparent_35%),linear-gradient(180deg,_#f8f1e7,_#fffdf9)] p-8 shadow-soft sm:p-10">
+        <div class="max-w-3xl">
+          <p class="section-kicker">Services</p>
+          <h1 class="font-display text-4xl leading-tight sm:text-5xl">Comprehensive care, arranged as a modern service gallery.</h1>
+          <p class="mt-5 text-base leading-8 text-mocha/85">The clinic offers preventive care, diagnosis, treatment and emergency response in a setting designed to feel calm and efficient for both pets and pet parents.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="grid items-stretch gap-6 md:grid-cols-3">
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="shield-plus" class="h-5 w-5"></i></div>
+          <h2>Vaccinations</h2>
+          <p>Scheduled immunization plans with reminders and age-specific recommendations.</p>
+        </article>
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="scan-heart" class="h-5 w-5"></i></div>
+          <h2>General Consultations & Diagnostics</h2>
+          <p>Symptom evaluation, clinical examination, treatment direction, and follow-up planning for routine and complex concerns.</p>
+        </article>
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="dog" class="h-5 w-5"></i></div>
+          <h2>Pet Wellness Exams</h2>
+          <p>Routine health checks to track growth, weight, mobility, dental condition, and overall wellbeing.</p>
+        </article>
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="sparkles" class="h-5 w-5"></i></div>
+          <h2>Skin & Coat Care</h2>
+          <p>Support for itching, allergies, coat thinning, fungal issues, and maintenance planning.</p>
+        </article>
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="pill" class="h-5 w-5"></i></div>
+          <h2>Treatment Plans</h2>
+          <p>Clear medication guidance and recovery supervision with owner-friendly instructions.</p>
+        </article>
+        <article class="service-showcase h-full">
+          <div class="service-badge"><i data-lucide="ambulance" class="h-5 w-5"></i></div>
+          <h2>Emergency Support</h2>
+          <p>Fast triage and immediate care coordination when urgent symptoms need quick professional attention.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-clay/35 bg-[#efe4d4]">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div>
+        <h3 class="font-display text-2xl">Jai Gurudev Pet Clinic</h3>
+        <p class="mt-4 text-sm leading-7 text-mocha/85">Warm, dependable veterinary care focused on prevention, healing, and a reassuring clinic experience.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Clinic Info</h4>
+        <p class="footer-text">Dr. R. B. Chougule</p>
+        <p class="footer-text">Compassionate small animal care</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Timings</h4>
+        <p class="footer-text">Mon - Sat: 9:00 AM to 8:00 PM</p>
+        <p class="footer-text">Sunday: 10:00 AM to 1:00 PM</p>
+        <p class="footer-text">Emergency 24/7 support available</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Contact</h4>
+        <a href="tel:+918788266835" class="footer-link">+91 87882 66835</a>
+        <p class="footer-text">Quick assistance for appointments and emergencies</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+918788266835" class="floating-call" aria-label="Call Jai Gurudev Pet Clinic">
+    <i data-lucide="phone" class="h-5 w-5"></i>
+  </a>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
